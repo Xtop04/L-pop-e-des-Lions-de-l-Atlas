@@ -1,0 +1,88 @@
+:root {
+  --maroc-red: #c1272d;
+  --maroc-green: #006233;
+  --bg-light: #f4f4f4;
+  --text-dark: #333;
+  --card-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.main-header {
+  background-color: var(--maroc-red);
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+  border-bottom: 8px solid var(--maroc-green);
+}
+
+.main-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+}
+
+.card {
+  background: white;
+  margin: 20px 0;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  border-left: 5px solid var(--maroc-green);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+h2, h3 {
+  color: var(--maroc-red);
+}
+
+.colors {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.red-block, .green-block {
+  flex: 1;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.red-block { background-color: var(--maroc-red); }
+.green-block { background-color: var(--maroc-green); }
+
+.main-footer {
+  background-color: #222;
+  color: #888;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+  .main-header h1 {
+    font-size: 1.8rem;
+  }
+}
